@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HydraX</title>
+<meta name="description" content="HydraX. Something new is coming.">
+<meta name="theme-color" content="#0A0B0E">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: #0A0B0E;
+    color: #E8EAF0;
+    font: 16px/1.5 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .glow {
+    position: fixed;
+    left: 50%;
+    top: 42%;
+    width: 760px;
+    height: 760px;
+    margin: -380px 0 0 -380px;
+    background: radial-gradient(closest-side, rgba(255, 45, 154, .16), rgba(124, 92, 255, .08) 45%, rgba(10, 11, 14, 0) 70%);
+    animation: breathe 9s ease-in-out infinite;
+    pointer-events: none;
+  }
+  main { position: relative; text-align: center; padding: 32px; }
+  .mark { width: 112px; height: 112px; }
+  .word { margin: 30px 0 0; font-size: 34px; font-weight: 700; letter-spacing: .2em; padding-left: .2em; line-height: 1; }
+  .word b { color: #FF2D9A; font-weight: 700; }
+  .line { margin: 22px 0 0; font-size: 15px; letter-spacing: .28em; padding-left: .28em; text-transform: uppercase; color: #8B91A1; }
+  @keyframes breathe { 0%, 100% { opacity: .75; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+  @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+  @media (max-width: 480px) { .word { font-size: 26px; } .line { font-size: 12px; } .mark { width: 92px; height: 92px; } }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main>
+  <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="HydraX">
+    <defs>
+      <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="8" y1="6" x2="56" y2="58">
+        <stop offset="0" stop-color="#FF2D9A"/>
+        <stop offset="1" stop-color="#7C5CFF"/>
+      </linearGradient>
+    </defs>
+    <path d="M32 5 54 13v17c0 14-9.5 24-22 29C19.5 54 10 44 10 30V13z" fill="url(#g)"/>
+    <g fill="none" stroke="#0A0B0E" stroke-width="3.4" stroke-linecap="round">
+      <path d="M32 47V24"/>
+      <path d="M32 47c0-9-10-9-10-19"/>
+      <path d="M32 47c0-9 10-9 10-19"/>
+    </g>
+    <g fill="#0A0B0E"><circle cx="32" cy="21" r="3.3"/><circle cx="22" cy="25" r="3.3"/><circle cx="42" cy="25" r="3.3"/></g>
+  </svg>
+  <h1 class="word">HYDRA<b>X</b></h1>
+  <p class="line">Something new is coming</p>
+</main>
+</body>
+</html>
