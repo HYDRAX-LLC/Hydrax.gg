@@ -1,15 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="8" y1="6" x2="56" y2="58">
-      <stop offset="0" stop-color="#FF2D9A"/>
-      <stop offset="1" stop-color="#7C5CFF"/>
-    </linearGradient>
+    <linearGradient id="lit" gradientUnits="userSpaceOnUse" x1="6" y1="4" x2="58" y2="60"><stop offset="0" stop-color="#22E1FF"/><stop offset="1" stop-color="#3B7CFF"/></linearGradient>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="6" y1="4" x2="58" y2="60"><stop offset="0" stop-color="#158C9E"/><stop offset="1" stop-color="#254D9E"/></linearGradient>
+    <mask id="cut"><rect width="64" height="64" fill="#fff"/><path d="M41.46 23.61A12 12 0 1 0 41.46 38.39" fill="none" stroke="#000" stroke-width="6.2" stroke-linecap="round"/><circle cx="32" cy="31" r="7.2" fill="#000"/></mask>
   </defs>
-  <path d="M32 5 54 13v17c0 14-9.5 24-22 29C19.5 54 10 44 10 30V13z" fill="url(#g)"/>
-  <g fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round">
-    <path d="M32 47V24"/>
-    <path d="M32 47c0-9-10-9-10-19"/>
-    <path d="M32 47c0-9 10-9 10-19"/>
+  <g mask="url(#cut)">
+    <path d="M32 4 10 12v18c0 14 9.5 24 22 30z" fill="url(#shade)"/>
+    <path d="M32 4 54 12v18c0 14-9.5 24-22 30z" fill="url(#lit)"/>
   </g>
-  <g fill="#fff"><circle cx="32" cy="21" r="3.3"/><circle cx="22" cy="25" r="3.3"/><circle cx="42" cy="25" r="3.3"/></g>
+  <circle cx="32" cy="31" r="4.4" fill="#22E1FF"/>
 </svg>
